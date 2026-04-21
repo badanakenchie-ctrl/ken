@@ -11,7 +11,7 @@ export default function Index() {
       }}
     >
       <Text style={{ color: "white", fontSize: 30 }}>
-        Kenchie C. Badana BSIT 2B
+       Mark Angelo Peñeda BSIT 2B
       </Text>
     </View>
   );
